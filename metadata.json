@@ -1,0 +1,5 @@
+{
+  "name": "Excel Email Sender",
+  "description": "An application to upload an Excel file containing a list of emails, parse the emails, and simulate sending messages to them with status tracking.",
+  "requestFramePermissions": []
+}
